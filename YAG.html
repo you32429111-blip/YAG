@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YAG | صفحتي</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="card">
+        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=YAG&backgroundColor=e2e8f0" alt="صورة YAG" class="avatar">
+
+        <h1>YAG</h1>
+        <p class="subtitle">صفحة شخصية ومختصر روابطي</p>
+        <p class="bio">أهلاً بك. هنا تجد حسابي على إنستقرام وتيك توك، بالإضافة إلى الـ ID الخاص بي.</p>
+
+        <div class="actions">
+            <a href="https://www.instagram.com/youssef47697?knvt=MXFnYnlzYWs5YzFwZA=='' target="_blank" rel="noopener noreferrer" class="btn">
+                إنستقرام
+            </a>
+
+            <a href="https://tiktok.com/@youssef19121" target="_blank" rel="noopener noreferrer" class="btn">
+                تيك توك
+            </a>
+<a href="https://www.snapchat.com/add/y11738204"_blank" rel="noopener noreferrer" class="btn">
+    سناب شات
+</a>
+
+            <button type="button" id="copyBtn" class="btn btn-outline" onclick="copyID(9098824783)">
+                نسخ الـ ID
+            </button>
+        </div>
+
+        <footer>
+            © <span id="year"></span> YAG
+        </footer>
+    </main>
+
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+
+        function copyID() {
+            const idValue = "5123456789"; // غيّر الرقم إلى الـ ID الخاص بك
+            navigator.clipboard.writeText(idValue).then(() => {
+                const btn = document.getElementById("copyBtn");
+                const original = btn.textContent;
+                btn.textContent = "تم النسخ: " + idValue;
+                btn.classList.add("copied");
+
+                setTimeout(() => {
+                    btn.textContent = original;
+                    btn.classList.remove("copied");
+                }, 2000);
+            });
+        }
+    </script>
+
+</body>
+</html>
